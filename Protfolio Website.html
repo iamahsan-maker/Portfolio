@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/9f59fca887.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"> -->
+</head>
+
+<body data-aos="fade-up">
+    <div class="container">
+        <div class="logo">
+            <a href="#">WebDev.</a>
+        </div>
+        <nav class="topnav" id="myTopnav">
+            <ul>
+                <li class="none" onclick="crossFunction()"></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#skill">Skills</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contect">Contect</a></li>
+            </ul>
+        </nav>
+        <button class="manu-icon" onclick="myFunction()">
+            <i class='bx bx-menu'></i>
+        </button>
+    </div>
+    <div class="main-flex" id="home">
+        <div class="text">
+            <h1>I'm <span class="auto-typed"></span> </h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam ut tempora, sint ratione officiis,
+                aliquid facere assumenda iste neque laudantium odit corrupti culpa, earum unde provident eligendi
+                doloremque eaque omnis!</p>
+            <div class="icons">
+                <a href="https://www.linkedin.com/in/ahsan-haider-895034263/"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://www.facebook.com/ahsan.haider.609804"><i class='bx bxl-facebook-circle'></i></a>
+                <a href=""><i class='bx bxl-twitter'></i></a>
+                <a href="https://www.instagram.com/iamahsanhaider/"><i class='bx bxl-instagram-alt'></i></a>
+            </div>
+            <div class="btn">
+                <a href="#">View Profile</a>
+            </div>
+        </div>
+        <div class="image">
+            <img src="ahsan.png" alt="Ahsan">
+        </div>
+    </div>
+    <div id="about">
+        <div class="about">
+            <h1>About<span> Me</span></h1>
+            <div class="section">
+                <div class="image">
+                    <img src="ahsan.png" alt="ahsan">
+                </div>
+                <div class="text-section">
+                    <h2>Ahsan<span> Haider</span></h2>
+                    <h3><span class="Fronted"></span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora magni placeat repellat minima
+                        minus?
+                        Consequatur suscipit placeat, reiciendis omnis unde veritatis eveniet ut atque magni laboriosam
+                        beatae distinctio, mollitia expedita.</p>
+                    <div class="btn">
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--About section-->
+    <div class="service" id="service">
+        <h1>My<span> Service</span></h1>
+        <div class="boxs">
+            <div class="card1">
+                <i class='bx bxl-figma'></i>
+                <h2>Figma Design</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. A quis ipsum possimus modi, quibusdam
+                    itaque eos quasi dolorum maiores voluptate! Expedita ratione perferendis deserunt quam.</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card2">
+                <i class='bx bx-code-alt'></i>
+                <h2>Html Design</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio error nostrum soluta cupiditate
+                    voluptate maiores tempora. Magnam, nam ducimus a tenetur illum minima, accusamus ea quasi impedit,
+                    quam architecto soluta?</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card3">
+                <i class='bx bxl-wordpress'></i>
+                <h2>Wordpress Design</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Neque perspiciatis molestiae dolor possimus
+                    porro praesentium minima quasi sunt excepturi odio perferendis accusantium, itaque rerum reiciendis
+                    facilis ea. Officia, quis. Asperiores.</p>
+                <a href="#">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="h1" id="skill">
+        <h1>Technical Skill</h1>
+    </div>
+    <div class="skill-section">
+        <div class="bar">
+            <div class="skill">
+                <h3>Html</h3>
+            </div>
+            <div class="bar_box">
+                <div class="html-skill"></div>
+                <div class="ps">90%</div>
+            </div>
+            <div class="skill">
+                <h3>Css</h3>
+            </div>
+            <div class="bar_box">
+                <div class="css-skill"></div>
+                <div class="ps">80%</div>
+            </div>
+            <div class="skill">
+                <h3>Figma</h3>
+            </div>
+            <div class="bar_box">
+                <div class="figma-skill"></div>
+                <div class="ps">60%</div>
+            </div>
+        </div>
+        <div class="h2">
+            <h1>Professional Skill</h1>
+        </div>
+        <div class="professional">
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>83<span>%</span></h3>
+                <h4>Html</h4>
+            </div>
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>53<span>%</span></h3>
+                <h4>Css</h4>
+            </div>
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>63<span>%</span></h3>
+                <h4>Figma</h4>
+            </div>
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>3<span>%</span></h3>
+                <h4>Javascript</h4>
+            </div>
+        </div>
+    </div>
+    <div class="animated-card-heading" id="project">
+        <h1>My <span> Project</span></h1>
+        <div class="animated-card">
+            <div class="card1">
+                <img src="https://i.ytimg.com/vi/gdQ5127HcFU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCsB-_XA1zWKy1mAMTZwx-SLbPCww"
+                    alt="">
+                <h3>HTML IDEAS</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore animi fugit suscipit velit
+                    doloribus fugiat minima vero nulla voluptates. Mollitia, libero officiis soluta voluptatem error
+                    alias enim officia laboriosam quis!</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card2">
+                <img src="https://allprojectideas.com/storage/2024/07/Figma-Project-Ideas.jpg" alt="">
+                <h3>Figma Design</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, dignissimos voluptas sunt dicta omnis
+                    beatae aspernatur cupiditate ducimus repudiandae provident corrupti possimus velit et. Voluptatum
+                    commodi reiciendis numquam libero ad.</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card3">
+                <img src="https://seahawkmedia.com/wp-content/uploads/2025/05/Modern-Project-Front-Page-Design-1024x614.jpg"
+                    alt="">
+                <h3>Wordpress Project Ideas</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, dignissimos voluptas sunt dicta omnis
+                    beatae aspernatur cupiditate ducimus repudiandae provident corrupti possimus velit et. Voluptatum
+                    commodi reiciendis numquam libero ad.</p>
+                <a href="#">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="contect">
+        <div class="contect-heading">
+            <h1>Contect Us</h1>
+            <div class="icon-text">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:ahsan@gmail.com">ahsan@gmail.com</a>
+            </div>
+            <div class="icon-text">
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:03313818523">123456789</a>
+            </div>
+            <div class="icons">
+                <a href="https://web.facebook.com/profile.php?id=100060979244882"><i
+                        class="fa-brands fa-square-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/ahsan_haider05/"><i class="fa-brands fa-square-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/ahsan-haider-895034263/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="contect-btn">
+                <a href="">View More</a>
+            </div>
+        </div>
+        <form action="">
+            <div class="contect-input">
+                <div class="input-item">
+                    <input type="name" placeholder="Ahsan">
+                </div>
+                <div class="input-item">
+                    <input type="email" placeholder="ahsan@gmail.com">
+                </div>
+                <div class="input-item">
+                    <input type="text" placeholder="Message" id="text-box">
+                </div>
+                <div class="submit-btn">
+                    <a href="">Submit</a>
+                </div>
+
+            </div>
+        </form>
+       
+    </div>
+     <div class="btns1">
+            <a href="#contect">Sign in</a>
+        </div>
+    <footer>
+        <div class="footer">
+            <p>Copyright@Ahsan Developed with HTML CSS .Javascript</p>
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+        let type = new Typed(".auto-typed", {
+            strings: ["Ahsan", "a Coder", "a Web Developer and Web Designer"],
+            typeSpeed: 150,
+            backSpeed: 150,
+            loop: true,
+        })
+    </script>
+    <script>
+        let typed = new Typed(".Fronted", {
+            strings: ["Fronted Developer"],
+            typeSpeed: 150,
+            backSpeed: 150,
+            loop: true,
+        })
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game</title>
+    <style>
+        body {
+            margin-left: 80px;
+        }
+
+        .container {
+            position: absolute;
+            top: 383px;
+            left: 530px;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+
+        }
+
+        .center_1 {
+            width: 150px;
+            height: 100px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: red;
+        }
+
+        .center_2 {
+            width: 150px;
+            height: 100px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: yellow;
+        }
+
+        .center_3 {
+            width: 150px;
+            height: 100px;
+            border: 2px solid black;
+            background-color: green;
+        }
+
+        .center_4 {
+            width: 150px;
+            height: 100px;
+            border: 2px solid black;
+            background-color: blue;
+        }
+
+        .first {
+            display: flex;
+            gap: 380px;
+        }
+
+        .first_box {
+            width: 400px;
+            height: 330px;
+            border: 2px solid black;
+            margin-left: 20px;
+            margin-bottom: 300px;
+            background-color: red;
+            border-radius: 14px; 
+        }
+
+        .second_box {
+            width: 400px;
+            height: 330px;
+            border: 2px solid black;
+            background-color: yellow;
+            border-radius: 14px;
+        }
+
+        .second {
+            display: flex;
+            gap: 380px;
+        }
+
+        .third_box {
+            width: 400px;
+            height: 330px;
+            border: 2px solid black;
+            margin-left: 20px;
+            background-color: green;
+            border-radius: 14px;
+
+        }
+
+        .fourth_box {
+            width: 400px;
+            height: 330px;
+            border: 2px solid black;
+            background-color: blue;
+            border-radius: 14px;
+        }
+
+        .small_boxs {
+            position: absolute;
+            left: 774px;
+            top: 8.5px;
+        }
+
+        .center_5 {
+            width: 96px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+        }
+
+        .center_6 {
+            width: 96px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: yellow;
+        }
+
+        .small_box {
+            position: absolute;
+            left: 643px;
+            top: 8.5px;
+        }
+
+        .center_7 {
+            width: 112px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: yellow;
+        }
+
+        .center_8 {
+            width: 112px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+        }
+
+        .small_boxz {
+            position: absolute;
+            left: 516px;
+            top: 8.5px;
+        }
+
+        .center_0 {
+            width: 103px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+
+        }
+
+        .center_9 {
+            width: 103px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: red;
+        }
+
+        .second_small_box{
+            position:absolute;
+            left: 516px;
+            top: 633px;
+        }
+
+        .center_11 {
+            width: 103px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+
+        }
+
+        .center_10 {
+            width: 103px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: green;
+        }
+        
+        .second_small_boxz{
+            position:absolute;
+            left: 640px;
+            top: 633px;
+        }
+        .second_small_boxs{
+            position:absolute;
+            left: 767px;
+            top: 633px;
+        }
+
+        .center_12 {
+            width: 103px;
+            height: 45px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: blue;
+        }
+
+        .Third_small_boxs{
+            position:absolute;
+            display: flex;
+            left: 90px;
+            top: 350px;
+        }
+
+        .center_13 {
+            width: 57px;
+            height:85px;
+            border: 2px solid black;
+            margin-left: 10px;
+        }
+
+        .center_14 {
+            width: 57px;
+            height:85px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: red;
+            margin-left: 10px;
+        }
+
+        .Third_small_box{
+            position:absolute;
+            display: flex;
+            left: 90px;
+            top: 450px;
+        }
+        .Third_small_boxz{
+            position:absolute;
+            display: flex;
+            left: 90px;
+            top: 550px;
+        }
+
+        .center_15 {
+            width: 57px;
+            height:85px;
+            border: 2px solid black;
+            margin-bottom: 10px;
+            background-color: green;
+            margin-left: 10px;
+        }
+
+        .fourth_small_boxz{
+            position:absolute;
+            display: flex;
+            left: 862px;
+            top: 550px;
+        }
+
+        .center_16 {
+            width: 57px;
+            height:85px;
+            margin-left: 10px;
+            border: 2px solid black;
+            background-color: blue;
+        }
+
+        .fourth_small_box{
+            position:absolute;
+            display: flex;
+            left: 862px;
+            top: 450px;
+        }
+
+        .fourth_small_boxs{
+            position:absolute;
+            display: flex;
+            left: 862px;
+            top: 350px; 
+        }
+
+        .circle{
+            position: relative;
+            display: flex;
+            gap:100px;
+            justify-content: center;
+            align-items: center;
+            top: 20px;
+        }
+
+        .small_circle{
+            width: 100px;
+            height: 90px;
+            border-radius: 8px;
+            border: 2px solid #fff;
+            box-shadow: 0px  0px  8px  5px #4e0101;
+            
+        }
+
+        .top{
+            margin-top: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="center">
+            <div class="center_1"></div>
+            <div class="center_2"></div>
+        </div>
+        <div class="center">
+            <div class="center_3"></div>
+            <div class="center_4"></div>
+        </div>
+    </div>
+
+    <div class="small_boxs">
+        <div class="center_5"></div>
+        <div class="center_6"></div>
+        <div class="center_5"></div>
+        <div class="center_5"></div>
+        <div class="center_5"></div>
+        <div class="center_5"></div>
+    </div>
+    <div class="small_box">
+        <div class="center_8"></div>
+        <div class="center_7"></div>
+        <div class="center_7"></div>
+        <div class="center_7"></div>
+        <div class="center_7"></div>
+        <div class="center_7"></div>
+    </div>
+    <div class="small_boxz">
+        <div class="center_0"></div>
+        <div class="center_0"></div>
+        <div class="center_9"></div>
+        <div class="center_0"></div>
+        <div class="center_0"></div>
+        <div class="center_0"></div>
+    </div>
+    <div class="second_small_box">
+        <div class="center_11"></div>
+        <div class="center_11"></div>
+        <div class="center_11"></div>
+        <div class="center_11"></div>
+        <div class="center_10"></div>
+        <div class="center_11"></div>
+    </div>
+    <div class="second_small_boxz">
+        <div class="center_10"></div>
+        <div class="center_10"></div>
+        <div class="center_10"></div>
+        <div class="center_10"></div>
+        <div class="center_10"></div>
+        <div class="center_11"></div>
+    </div>
+    <div class="second_small_boxs">
+        <div class="center_11"></div>
+        <div class="center_11"></div>
+        <div class="center_11"></div>
+        <div class="center_12"></div>
+        <div class="center_11"></div>
+        <div class="center_11"></div>
+    </div>
+    <div class="Third_small_boxs">
+        <div class="center_13"></div>
+        <div class="center_14"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+    </div>
+    <div class="Third_small_box">
+        <div class="center_13"></div>
+        <div class="center_14"></div>
+        <div class="center_14"></div>
+        <div class="center_14"></div>
+        <div class="center_14"></div>
+        <div class="center_14"></div>
+    </div>
+    <div class="Third_small_boxz">
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_15"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+    </div>
+    <div class="fourth_small_boxz">
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_16"></div>
+        <div class="center_13"></div>
+    </div>
+    <div class="fourth_small_box">
+        <div class="center_16"></div>
+        <div class="center_16"></div>
+        <div class="center_16"></div>
+        <div class="center_16"></div>
+        <div class="center_16"></div>
+        <div class="center_13"></div>
+    </div>
+    <div class="fourth_small_boxs">
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+        <div class="center_16"></div>
+        <div class="center_13"></div>
+        <div class="center_13"></div>
+    </div>
+
+    <div class="first">
+        <div class="first_box">
+              <div class="circle">
+                <div class="small_circle"></div>
+                <div class="small_circle"></div>
+            </div>
+                <div class="circle">
+                <div class="small_circle top"></div>
+                <div class="small_circle top"></div>
+              </div>
+        </div>
+        <div class="second_box">
+            <div class="circle">
+                <div class="small_circle"></div>
+                <div class="small_circle"></div>
+            </div>
+                <div class="circle">
+                <div class="small_circle top"></div>
+                <div class="small_circle top"></div>
+              </div>
+        </div>
+    </div>
+    <div class="second">
+        <div class="third_box">
+            <div class="circle">
+                <div class="small_circle"></div>
+                <div class="small_circle"></div>
+            </div>
+                <div class="circle">
+                <div class="small_circle top"></div>
+                <div class="small_circle top"></div>
+              </div>
+        </div>
+        <div class="fourth_box">
+            <div class="circle">
+                <div class="small_circle"></div>
+                <div class="small_circle"></div>
+            </div>
+                <div class="circle">
+                <div class="small_circle top"></div>
+                <div class="small_circle top"></div>
+              </div>
+        </div>
+    </div>
+</body>
+
+</html>

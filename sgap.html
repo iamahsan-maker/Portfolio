@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/9f59fca887.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"> -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #020236;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            /* overflow-x: hidden; */
+        }
+
+        .container {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 100px;
+            background-color: #15157c;
+            display: flex;
+            /* gap: 20rem; */
+            z-index: 2;
+            animation: fadeInAnimation;
+            animation-duration: 3s;
+            animation-delay: 0.1s;
+            transition: all 0.5s ease;
+        }
+
+        @keyframes fadeInAnimation {
+            0% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 100%;
+            }
+        }
+
+
+
+        .logo a {
+            position: absolute;
+            font-size: 2rem;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 600;
+            text-decoration: none;
+            color: #fff;
+            margin-top: 1.5rem;
+            margin-left: 2rem;
+        }
+
+        nav {
+            display: flex;
+            position: absolute;
+            top: 2rem;
+            left: 25rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            list-style: none;
+            animation: ahsanKaAnimation;
+            animation-duration: 1.7s;
+            animation-delay: 0.5s;
+            transition: all 0.2s ease-in;
+        }
+
+        @keyframes ahsanKaAnimation {
+            from {
+                transform: translateX(-50%);
+            }
+
+            to {
+                transform: translate(0%);
+            }
+        }
+
+        .manu-icon {
+            display: none;
+        }
+
+
+        nav ul li {
+            /* display: flex; */
+            list-style: none;
+            gap: 5rem;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 5rem;
+            font-size: 1.2rem;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 600;
+            position: relative;
+            animation: navulliaanimation 1.7s ease-in forwards;
+        }
+
+        @keyframes navulliaanimation {
+            from {
+                opacity: 0%;
+            }
+
+            to {
+                opacity: 100%;
+            }
+        }
+
+        li a:after {
+            content: '';
+            position: absolute;
+            background-color: rgb(53, 201, 247);
+            height: 3px;
+            width: 100%;
+            left: 0rem;
+            bottom: -2px;
+            align-items: center;
+            opacity: 0;
+            transition: all 0.3s;
+            pointer-events: none;
+        }
+
+        li a:hover::after {
+            opacity: 1;
+        }
+
+
+        .main-flex {
+            display: flex;
+            /* flex-wrap: wrap; */
+            justify-content: space-between;
+            animation: appear linear;
+        }
+
+
+
+        .main-flex .text h1 {
+            position: relative;
+            width: 35%;
+            top: 12rem;
+            left: 3rem;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            animation: navulliaanimation 0.7s ease-out;
+        }
+
+        @keyframes navulliaanimation {
+            from {
+                opacity: 0%;
+                transform: translateY( 30px);
+            }
+
+            to {
+                opacity: 100%;
+                transform: translateY(0px);
+            }
+        }
+
+        .main-flex .text span {
+            color: #72d2f8;
+            text-shadow: 0px 0px 20px #72d2f8;
+        }
+
+        .main-flex .text p {
+            position: relative;
+            top: 13rem;
+            left: 3rem;
+            color: #fff;
+            font-size: 1.2rem;
+            font-family: Arial, Helvetica, sans-serif;
+            width: 40%;
+
+        }
+
+        .main-flex .image img {
+            position: relative;
+            width: 250px;
+            height: 250px;
+            border-radius: 200px;
+            border: 5px solid #fff;
+            object-fit: cover;
+            right: 21rem;
+            top: 10rem;
+            box-shadow: 0px 0px 40px #72d2f8;
+        animation: navulliaanimation 0.7s ease-out;
+        }
+
+        @keyframes navulliaanimation {
+            from {
+                opacity: 0%;
+                transform: translateY( 35px);
+            }
+
+            to {
+                opacity: 100%;
+                transform: translateY(0px);
+            }
+        }
+        .main-flex .text .icons {
+            display: flex;
+            gap: 2rem;
+            flex-flow: row wrap;
+        }
+
+        .main-flex .text .icons {
+            position: relative;
+            font-size: 2rem;
+            color: #72d2f8;
+            top: 14rem;
+            left: 3rem;
+            text-shadow: 0px 0px 20px #72d2f8;
+        }
+
+        .main-flex .text .icons i {
+            border: 1px solid #72d2f8;
+            border-radius: 8px;
+        }
+
+        .main-flex .text .icons i:hover {
+            transition: 2s ease;
+            transform: scale(1.3);
+        }
+
+        .btn {
+            position: relative;
+            top: 17rem;
+            left: 3rem;
+        }
+
+        .btn a {
+            font-size: 1.2rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            padding: 0.7rem 2.5rem;
+            background-color: #72d2f8;
+            border-radius: 50px;
+            border: 1px solid #72d2f8;
+            text-decoration: none;
+            color: #fff;
+            filter: drop-shadow(0px 0px 10px #72d2f8);
+            transition: all 0.5s ease-in;
+        }
+
+        .btn a:hover {
+            filter: drop-shadow(0px 0px 50px #72d2f8);
+            padding: 0.7rem 3.5rem;
+        }
+
+        .about h1 {
+            margin: auto;
+            font-size: 3rem;
+            font-family: sans-serif;
+            font-weight: 600;
+            color: #fff;
+            position: absolute;
+            top: 45rem;
+            left: 33rem;
+            text-align: center;
+        }
+
+        .about h1:after {
+            content: '';
+            position: absolute;
+            background-color: rgb(53, 201, 247);
+            height: 3px;
+            width: 100%;
+            left: 0rem;
+            bottom: -2px;
+            align-items: center;
+            opacity: 0;
+            transition: all 0.3s;
+            pointer-events: none;
+        }
+
+        .about h1:hover::after {
+            opacity: 1;
+        }
+
+        .about span {
+            color: #72d2f8;
+        }
+
+        .about .section {
+            display: flex;
+            gap: 4rem;
+        }
+
+        .about .section .image img {
+            width: 250px;
+            height: 250px;
+            position: relative;
+            border-radius: 170px;
+            border: 5px solid #fff;
+            object-fit: cover;
+            left: 9rem;
+            top: 35rem;
+            box-shadow: 0px 0px 40px #72d2f8;
+        }
+
+        .about .section .text-section {
+            top: 37rem;
+            position: relative;
+            left: 15rem;
+        }
+
+        .about .section .text-section h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            font-family: sans-serif;
+            color: #fff;
+        }
+
+        .about .section .text-section p {
+            width: 500px;
+            color: #fff;
+            font-size: 1rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+        }
+
+        .about .section .text-section h3 {
+            font-size: 1.7rem;
+            font-weight: 600;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #72d2f8;
+            filter: drop-shadow(0px 0px 20px #72d2f8);
+        }
+
+        .text-section .btn {
+            top: 8rem;
+            left: 0;
+        }
+
+        .service {
+            position: relative;
+            top: 50rem;
+        }
+
+        .service h1 {
+            width: 20%;
+            margin: auto;
+            color: #fff;
+            font-size: 3rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 700;
+
+        }
+
+        .service span {
+            color: #72d2f8;
+        }
+
+        .service .boxs {
+            position: absolute;
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 4rem;
+            gap: 2rem;
+        }
+
+        .boxs .card1 {
+            position: relative;
+            width: 45%;
+            padding: 3rem 1.5rem;
+            border: 2px solid black;
+            background-color: #000000;
+            border-radius: 8px;
+            margin-left: 2rem;
+            box-shadow: 0px 0px 20px #72d2f8;
+            margin-bottom: 4rem;
+            padding-bottom: 5rem;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+
+        .boxs .card1:hover {
+            transform: translateY(20px);
+        }
+
+        .boxs .card1 i {
+            font-size: 3rem;
+            font-weight: 500;
+            color: #fff;
+            margin-top: -2rem;
+            margin-bottom: 2rem;
+        }
+
+        .boxs .card1 h2 {
+            font-size: 2rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .boxs .card1 p {
+            font-size: 1rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 400;
+            color: #fff;
+            margin-bottom: 2rem;
+        }
+
+        .boxs .card1 a {
+            position: relative;
+            font-size: 0.9rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            padding: 0.7rem 2rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 0px 4px #ffffff;
+            text-decoration: none;
+            color: #000000;
+            /* margin-bottom: 6rem; */
+        }
+
+        .boxs .card2 {
+            position: relative;
+            width: 45%;
+            padding: 3rem 1.5rem;
+            border: 2px solid black;
+            background-color: #000000;
+            border-radius: 8px;
+            /* margin-left: 2rem;  */
+            margin-bottom: 4rem;
+            box-shadow: 0px 0px 10px #72d2f8;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+
+        .boxs .card2:hover {
+            transform: translateY(20px);
+        }
+
+
+        .boxs .card2 i {
+            font-size: 3rem;
+            font-weight: 500;
+            color: #fff;
+            margin-top: -2rem;
+            margin-bottom: 2rem;
+        }
+
+        .boxs .card2 h2 {
+            font-size: 2rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .boxs .card2 p {
+            font-size: 1rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 400;
+            color: #fff;
+            margin-bottom: 2rem;
+        }
+
+        .boxs .card2 a {
+            position: relative;
+            font-size: 0.9rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            padding: 0.7rem 2rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 0px 4px #ffffff;
+            text-decoration: none;
+            color: #000000;
+            /* margin-bottom: 6rem; */
+        }
+
+        .boxs .card3 {
+            position: relative;
+            width: 45%;
+            padding: 3rem 1.5rem;
+            border: 2px solid black;
+            background-color: #000000;
+            border-radius: 8px;
+            margin-right: 2rem;
+            margin-bottom: 4rem;
+            box-shadow: 0px 0px 10px #72d2f8;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+
+        .boxs .card3:hover {
+            transform: translateY(20px);
+        }
+
+        .boxs .card3 i {
+            font-size: 3rem;
+            font-weight: 500;
+            color: #fff;
+            margin-top: -2rem;
+            margin-bottom: 2rem;
+        }
+
+        .boxs .card3 h2 {
+            font-size: 2rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .boxs .card3 p {
+            font-size: 1rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 400;
+            color: #fff;
+            margin-bottom: 2rem;
+        }
+
+        .boxs .card3 a {
+            position: relative;
+            font-size: 0.9rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            padding: 0.7rem 2rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 0px 4px #ffffff;
+            text-decoration: none;
+            color: #000000;
+            /* margin-bottom: 6rem; */
+        }
+
+        .h1 {
+            position: relative;
+            top: 90rem;
+            margin-left: 6rem;
+            color: #fff;
+            font-size: 1em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 600;
+        }
+
+        .h2 h1 {
+            position: absolute;
+            top: -8rem;
+            margin-left: 15rem;
+            color: #fff;
+            font-size: 2em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 600;
+        }
+
+        .skill-section {
+            display: flex;
+            top: 96rem;
+            position: relative;
+            gap: 7rem;
+        }
+
+        .skill {
+            margin: 20px 0;
+            width: 500px;
+        }
+
+        .skill h3 {
+            color: #fff;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            left: 3rem;
+            position: relative;
+        }
+
+        .skill-name {
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border: 2px solid white;
+        }
+
+        .bar_box {
+            background-color: #000;
+            position: relative;
+            left: 3rem;
+            /* border-radius: 50px; */
+            border: 2px solid white;
+        }
+
+        .ps {
+            position: absolute;
+            top: 0px;
+            right: 2px;
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: bold;
+            opacity: 20%;
+        }
+
+        .html-skill {
+            animation: html 2s forwards;
+            width: 0%;
+            background: #72d2f8;
+            height: 20px;
+            /* border-radius: 50px; */
+        }
+
+        .css-skill {
+            animation: css 2s forwards;
+            width: 0%;
+            background: #72d2f8;
+            height: 20px;
+            z-index: -1;
+            /* border-radius: 50px; */
+        }
+
+        .figma-skill {
+            animation: figma 2s forwards;
+            width: 0%;
+            background: #72d2f8;
+            height: 20px;
+            /* border-radius: 50px; */
+
+        }
+
+        @keyframes html {
+            to {
+                width: 90%;
+            }
+        }
+
+        @keyframes css {
+            to {
+                width: 80%;
+            }
+        }
+
+        @keyframes figma {
+            to {
+                width: 60%;
+            }
+        }
+
+        .professional {
+            display: flex;
+            justify-content: center;
+            position: relative;
+            flex-wrap: wrap;
+            gap: 150px;
+        }
+
+        .professional .progress {
+            --size: 150px;
+            /* Adjust circle size */
+            position: relative;
+            width: var(--size);
+            height: var(--size);
+            border-radius: 50%;
+            color: #fff;
+            background: #444 linear-gradient(to right, transparent 50%, var(--clr) 0);
+        }
+
+        .professional .progress h3 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2.3em;
+            z-index: 1;
+            font-weight: 500;
+        }
+
+        .professional .progress h3 span {
+            font-size: 0.63em;
+            font-weight: 400;
+        }
+
+        .professional .progress h4 {
+            position: absolute;
+            top: 62%;
+            left: 50%;
+            transform: translate(-50%);
+            font-weight: 500;
+            z-index: 1;
+            text-transform: uppercase;
+            color: var(--clr);
+        }
+
+        .professional .progress::before {
+            content: '';
+            display: block;
+            height: 100%;
+            margin-left: 50%;
+            transform-origin: left;
+            border-radius: 0 100% 100% 0/50%;
+            background: var(--clr);
+            box-shadow: 0px 0px 10px var(--clr);
+            transform: rotate(calc((var(--i) * 0.01turn)));
+            /* Corrected rotation formula */
+        }
+
+        .professional .progress::after {
+            content: '';
+            position: absolute;
+            inset: 10px;
+            border-radius: 50%;
+            background-color: #000;
+            animation: fill-animation 2s ease-out;
+            /* Corrected animation */
+        }
+
+        @keyframes fill-animation {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(calc(var(--i) * 3.6deg));
+            }
+        }
+
+
+        @keyframes Figma {
+            to {
+                width: 0%;
+            }
+        }
+
+        .animated-card-heading {
+            position: relative;
+            top: 110rem;
+            text-align: center;
+        }
+
+        .animated-card-heading h1 {
+            font-size: 2.5em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 600;
+            color: #fff;
+
+        }
+
+        .animated-card-heading span {
+            color: #72d2f8;
+        }
+
+        .animated-card {
+            display: flex;
+            justify-content: space-evenly;
+            position: relative;
+            top: 7rem;
+        }
+
+        .animated-card img {
+            width: 401px;
+            height: 251px;
+            border-radius: 8px 8px 0 0;
+            margin-top: -1px;
+            margin-left: -1px;
+        }
+
+        .animated-card .card1 {
+            width: 399px;
+            position: relative;
+            /* padding: 1rem 2rem; */
+            border: 1px solid #000;
+            border-radius: 8px;
+            background-color: #000;
+            margin-left: 2rem;
+            padding-bottom: 3rem;
+            transition: ease 1s;
+        }
+
+        .animated-card .card2 {
+            width: 399px;
+            position: relative;
+            /* padding: 1rem 2rem; */
+            border: 1px solid #000;
+            border-radius: 8px;
+            background-color: #000;
+            margin-left: 2rem;
+            padding-bottom: 3rem;
+            transition: ease 1s;
+        }
+
+        .animated-card .card3 {
+            width: 399px;
+            position: relative;
+            /* padding: 1rem 2rem; */
+            border: 1px solid #000;
+            border-radius: 8px;
+            background-color: #000;
+            margin-left: 2rem;
+            margin-right: 2rem;
+            padding-bottom: 3rem;
+            transition: ease 1s;
+        }
+
+        .animated-card h3 {
+            font-size: 1.6em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 600;
+            color: #fff;
+            text-align: left;
+            margin-left: 1rem;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+
+        }
+
+        .animated-card p {
+            font-size: 0.9em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 400;
+            color: #fff;
+            text-align: left;
+            text-transform: capitalize;
+            margin-left: 1rem;
+            line-height: 1.2;
+            margin-right: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .animated-card a {
+            position: absolute;
+            font-size: 0.9rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            padding: 0.7rem 2rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 0px 4px #ffffff;
+            text-decoration: none;
+            color: #000000;
+            left: 1rem;
+
+        }
+
+        .animated-card .card1:hover {
+            transform: translateY(20px);
+        }
+
+        .animated-card .card2:hover {
+            transform: translateY(20px);
+        }
+
+        .animated-card .card3:hover {
+            transform: translateY(20px);
+        }
+
+        #contect {
+            position: relative;
+            top: 130rem;
+        }
+
+        .contect h1 {
+            color: #fff;
+            text-align: center;
+            font-size: 2.3em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 600;
+        }
+
+        .contect span {
+            color: #72d2f8;
+        }
+
+
+
+        #contect {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 17rem;
+            position: relative;
+            background: #020236;
+        }
+
+        .contect-heading h1 {
+            font-size: 45px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 700;
+            text-align: center;
+            color: #fff;
+            padding-bottom: 1rem;
+        }
+
+        .icon-text i {
+            font-size: 25px;
+            margin: 0.4rem 0.3rem 1rem 0.3rem;
+            cursor: pointer;
+            color: #ffffff;
+
+        }
+
+        .icon-text a {
+            font-size: 17px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0 0 -2rem 0;
+        }
+
+        .icon-text a:hover {
+            color: #000000;
+
+        }
+
+        .icons a i {
+            font-size: 30px;
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 1rem;
+            margin-bottom: 5rem;
+
+        }
+
+        .icons a i:hover {
+            color: #1877F2;
+            transition: 2s ease;
+            transform: scale(1.3);
+        }
+
+        .contect-input {
+            width: 100%;
+            /* margin: auto; */
+        }
+
+        .input-item input {
+            position: relative;
+            width: 600px;
+            height: 50px;
+            background: #fffffffa;
+            backdrop-filter: blur(5px);
+            margin-top: 40px;
+            margin-right: 70px;
+            border-radius: 9px;
+            border: 1px solid black;
+            padding-left: 1rem;
+
+        }
+
+
+        .input-item #text-box {
+            width: 600px;
+            padding-bottom: 200px;
+            padding-top: 20px;
+            padding-left: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .input-item input::placeholder {
+            font-size: 15px;
+            color: #0000008c;
+            /* padding-left: 10px; */
+
+        }
+
+        .contect-btn a {
+            width: 100px;
+            height: 60px;
+            padding: 1rem 3.5rem;
+            border: 2px solid #fff;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 17px;
+            overflow: hidden;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            box-shadow: inset 0 0 0 0 #ffffff;
+            transition: ease-out 0.8s;
+        }
+
+        .contect-btn a:hover {
+            box-shadow: inset 300px 0 0 0 #ffffff;
+            color: #000000;
+        }
+
+        .submit-btn a {
+            width: 100px;
+            height: 60px;
+            padding: 1rem 3.5rem;
+            border: 2px solid #fff;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 17px;
+            overflow: hidden;
+            color: #fff;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            box-shadow: inset 0 0 0 0 #ffffff;
+            transition: ease-out 0.8s;
+        }
+
+        .submit-btn a:hover {
+            box-shadow: inset 300px 0 0 0 #ffffff;
+            color: #000000;
+        }
+
+        .footer p {
+            width: 100%;
+            height: 70px;
+            background: #000000;
+            color: #fff;
+            text-align: center;
+            font-size: 18px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 500;
+            letter-spacing: 5px;
+            padding-top: 3rem;
+            position: relative;
+            top: 132rem;
+        }
+
+        .btns1 a {
+            padding: 15px 40px;
+            position: fixed;
+            right: 23px;
+            bottom: 20px;
+            background-color: #72d2f8;
+            border-radius: 8px;
+            z-index: 2;
+            text-decoration: none;
+            font-size: 19px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            color: #fff;
+            filter: drop-shadow(0px 0px 10px #72d2f8);
+            transition: all 0.5s ease-in;
+        }
+
+        .btns1 a:hover {
+            filter: drop-shadow(0px 0px 50px #72d2f8);
+            padding: 1rem 3.5rem;
+        }
+
+        @media(max-width:500px) {
+
+            html,
+            body {
+                max-width: 100%;
+                overflow-x: hidden;
+            }
+
+            .container {
+                max-width: 100%;
+                z-index: 1;
+                position: fixed;
+
+            }
+
+            .container nav {
+                display: block;
+                position: absolute;
+                left: 0px;
+                top: 100px;
+                z-index: 5;
+                padding: 10px 300px 10px 10px;
+                background-color: #3a3ae4;
+                display: none;
+            }
+
+            .logo a {
+                font-size: 2rem;
+                position: absolute;
+                left: 0px;
+                top: 7px;
+            }
+
+            .manu-icon {
+                display: block;
+                position: absolute;
+                right: 30px;
+                top: 28px;
+                font-size: 2.8rem;
+                color: #fff;
+                background-color: transparent;
+                border: none;
+                cursor: pointer;
+                z-index: 6;
+            }
+
+            nav ul {
+                display: flex;
+                flex-direction: column;
+                gap: 44px;
+
+
+            }
+
+            nav ul li a {
+                font-size: 1rem;
+                margin-left: 1rem;
+                font-family: "Barlow", sans-serif;
+                font-weight: 500;
+            }
+
+            nav ul li a:hover {
+                color: #000000;
+                padding: 5px 100px 5px 10px;
+            }
+
+            .main-flex {
+                flex-wrap: wrap;
+            }
+
+            .main-flex .image img {
+                width: 80%;
+                position: absolute;
+                top: 203px;
+                left: 70px;
+                border-radius: 10px;
+            }
+
+            .main-flex .text {
+                position: relative;
+                top: 20rem;
+                left: -1rem;
+            }
+
+            .main-flex .text h1 {
+                font-size: 1.5rem;
+                font-family: "Barlow", sans-serif;
+                font-weight: 700;
+                width: 90%;
+            }
+
+            .main-flex .text p {
+                width: 90%;
+                text-align: center;
+                font-size: 0.9rem;
+                font-family: "Barlow", sans-serif;
+            }
+
+            .main-flex .text .icons {
+                gap: 30px;
+                position: relative;
+                left: 6.5rem;
+            }
+
+            .btn a {
+                padding: 10px 40px;
+                font-size: 0.9rem;
+                font-family: "Barlow", sans-serif;
+                position: relative;
+                left: 9rem;
+            }
+
+            .none::before,
+            .none::after {
+                content: '';
+                position: absolute;
+                width: 6%;
+                height: 2px;
+                background-color: rgb(255, 255, 255);
+                top: 5%;
+                right: 15px;
+                transform: translateY(-50%) rotate(45deg)
+            }
+
+            .none::after {
+                transform: translateY(-50%) rotate(-45deg)
+            }
+
+            .about h1 {
+                position: absolute;
+                top: 52rem;
+                left: 10.5rem;
+                font-size: 2.5rem;
+                font-family: "Barlow", sans-serif;
+                font-weight: 700;
+
+            }
+
+            .about .section .text-section p {
+                width: 90%;
+                text-align: center;
+                font-size: 0.9rem;
+                font-family: "Barlow", sans-serif;
+            }
+
+            .about .section .text-section h2 {
+                position: relative;
+                left: 6rem;
+                font-size: 2.5rem;
+                font-family: "Barlow", sans-serif;
+                font-weight: 700;
+            }
+
+            .about .section .text-section h3 {
+                position: relative;
+                left: 6rem;
+            }
+
+            .about .section .text-section .btn {
+                position: relative;
+                left: -1rem;
+            }
+
+            .about .section .image img {
+                position: relative;
+                left: 8rem;
+            }
+
+            .about .section .text-section {
+                top: 37rem;
+                position: relative;
+                left: 2rem;
+            }
+
+            .about .section {
+                display: block;
+                position: relative;
+                top: 206px;
+            }
+
+            .service {
+                position: relative;
+                top: 65rem;
+            }
+
+            #service .boxs {
+                position: relative;
+                flex-direction: column;
+                left: 1.5rem;
+                gap: 1px;
+            }
+
+            #service h1 {
+                font-size: 2rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            #service .boxs .card1 {
+                width: 80%;
+                margin-left: 32px;
+            }
+
+            #service .boxs .card2 {
+                width: 80%;
+                margin-left: 32px;
+
+            }
+
+            #service .boxs .card3 {
+                width: 80%;
+                margin-left: 32px;
+                margin-right: 0px;
+            }
+
+            #skill {
+                display: none;
+            }
+
+            .animated-card {
+                width: 80%;
+                display: flex;
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .animated-card-heading h1 {
+                font-size: 2rem;
+                position: relative;
+                left: 0rem;
+            }
+
+            .animated-card .card3 {
+                margin-right: 0px;
+                padding-bottom: 4rem;
+            }
+
+            .animated-card .card2 {
+                margin-right: 0px;
+                padding-bottom: 4rem;
+            }
+
+            .animated-card .card1 {
+                margin-right: 0px;
+                padding-bottom: 4rem;
+            }
+
+            .animated-card-heading {
+                position: relative;
+                top: 66rem;
+                text-align: center;
+            }
+
+            #contect {
+                display: block;
+                position: relative;
+                left: 1rem;
+                top: 76rem;
+
+            }
+
+            #contect .icons {
+                display: none;
+            }
+
+            #contect .icon-text {
+                display: none;
+            }
+
+            #contect .contect-btn {
+                display: none;
+            }
+
+            .contect-input {
+                margin-left: 2rem;
+            }
+
+            .input-item input {
+                width: 100%;
+                max-width: 350px;
+                margin-right: 0px;
+            }
+
+            .input-item #text-box {
+                width: 400px;
+            }
+
+            .submit-btn a {
+                padding: 15px 60px;
+                font-size: 0.9rem;
+                font-family: "Barlow", sans-serif;
+                margin-left: 5.5rem;
+            }
+
+            .submit-btn a:hover {
+                box-shadow: inset 300px 0 0 0 #ffffff;
+                color: #000000;
+            }
+
+            .skill-section {
+                display: none;
+            }
+
+            .btns1 a {
+                display: block;
+                position: fixed;
+                right: 2rem;
+                overflow: hidden;
+            }
+
+            .footer p {
+                width: 100%;
+                font-size: 0.9rem;
+                font-family: "Barlow", sans-serif;
+                text-align: center;
+                padding: 10px 20px;
+                position: relative;
+                top: 80rem;
+            }
+
+            footer {
+                width: 100%;
+            }
+
+        }
+    </style>
+</head>
+
+<body data-aos="fade-up">
+    <div class="container">
+        <div class="logo">
+            <a href="#">WebDev.</a>
+        </div>
+        <nav class="topnav" id="myTopnav">
+            <ul>
+                <li class="none" onclick="crossFunction()"></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#skill">Skills</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contect">Contect</a></li>
+            </ul>
+        </nav>
+        <button class="manu-icon" onclick="myFunction()">
+            <i class='bx bx-menu'></i>
+        </button>
+    </div>
+    <div class="main-flex" id="home">
+        <div class="text">
+            <h1>I'm <span class="auto-typed"></span> </h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam ut tempora, sint ratione officiis,
+                aliquid facere assumenda iste neque laudantium odit corrupti culpa, earum unde provident eligendi
+                doloremque eaque omnis!</p>
+            <div class="icons">
+                <i class='bx bxl-linkedin'></i>
+                <i class='bx bxl-facebook-circle'></i>
+                <i class='bx bxl-twitter'></i>
+                <i class='bx bxl-instagram-alt'></i>
+            </div>
+            <div class="btn">
+                <a href="#">View Profile</a>
+            </div>
+        </div>
+        <div class="image">
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQE7ki_PkXk26Q/profile-displayphoto-crop_800_800/B4DZld7RhvHwAI-/0/1758217444175?e=1766016000&v=beta&t=x7Ro9WjVxhNhh5kuRbV0R6DV3QzcxgtwtpX8MYW3v2k"
+                alt="Ahsan">
+        </div>
+    </div>
+    <div id="about">
+        <div class="about">
+            <h1>About<span> Me</span></h1>
+            <div class="section">
+                <div class="image">
+                    <img src="https://media.licdn.com/dms/image/v2/D4D03AQE7ki_PkXk26Q/profile-displayphoto-crop_800_800/B4DZld7RhvHwAI-/0/1758217444175?e=1766016000&v=beta&t=x7Ro9WjVxhNhh5kuRbV0R6DV3QzcxgtwtpX8MYW3v2k"
+                        alt="ahsan">
+                </div>
+                <div class="text-section">
+                    <h2>Ahsan<span> Haider</span></h2>
+                    <h3><span class="Fronted"></span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora magni placeat repellat minima
+                        minus?
+                        Consequatur suscipit placeat, reiciendis omnis unde veritatis eveniet ut atque magni laboriosam
+                        beatae distinctio, mollitia expedita.</p>
+                    <div class="btn">
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--About section-->
+    <div class="service" id="service">
+        <h1>My<span> Service</span></h1>
+        <div class="boxs">
+            <div class="card1">
+                <i class='bx bxl-figma'></i>
+                <h2>Figma Design</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. A quis ipsum possimus modi, quibusdam
+                    itaque eos quasi dolorum maiores voluptate! Expedita ratione perferendis deserunt quam.</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card2">
+                <i class='bx bx-code-alt'></i>
+                <h2>Html Design</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio error nostrum soluta cupiditate
+                    voluptate maiores tempora. Magnam, nam ducimus a tenetur illum minima, accusamus ea quasi impedit,
+                    quam architecto soluta?</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card3">
+                <i class='bx bxl-wordpress'></i>
+                <h2>Wordpress Design</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Neque perspiciatis molestiae dolor possimus
+                    porro praesentium minima quasi sunt excepturi odio perferendis accusantium, itaque rerum reiciendis
+                    facilis ea. Officia, quis. Asperiores.</p>
+                <a href="#">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="h1" id="skill">
+        <h1>Technical Skill</h1>
+    </div>
+    <div class="skill-section">
+        <div class="bar">
+            <div class="skill">
+                <h3>Html</h3>
+            </div>
+            <div class="bar_box">
+                <div class="html-skill"></div>
+                <div class="ps">90%</div>
+            </div>
+            <div class="skill">
+                <h3>Css</h3>
+            </div>
+            <div class="bar_box">
+                <div class="css-skill"></div>
+                <div class="ps">80%</div>
+            </div>
+            <div class="skill">
+                <h3>Figma</h3>
+            </div>
+            <div class="bar_box">
+                <div class="figma-skill"></div>
+                <div class="ps">60%</div>
+            </div>
+        </div>
+        <div class="h2">
+            <h1>Professional Skill</h1>
+        </div>
+        <div class="professional">
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>83<span>%</span></h3>
+                <h4>Html</h4>
+            </div>
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>53<span>%</span></h3>
+                <h4>Css</h4>
+            </div>
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>63<span>%</span></h3>
+                <h4>Figma</h4>
+            </div>
+            <div class="progress" style="--i:85;--clr:#72d2f8;">
+                <h3>3<span>%</span></h3>
+                <h4>Javascript</h4>
+            </div>
+        </div>
+    </div>
+    <div class="animated-card-heading" id="project">
+        <h1>My <span> Project</span></h1>
+        <div class="animated-card">
+            <div class="card1">
+                <img src="https://i.ytimg.com/vi/gdQ5127HcFU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCsB-_XA1zWKy1mAMTZwx-SLbPCww"
+                    alt="">
+                <h3>HTML IDEAS</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore animi fugit suscipit velit
+                    doloribus fugiat minima vero nulla voluptates. Mollitia, libero officiis soluta voluptatem error
+                    alias enim officia laboriosam quis!</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card2">
+                <img src="https://allprojectideas.com/storage/2024/07/Figma-Project-Ideas.jpg" alt="">
+                <h3>Figma Design</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, dignissimos voluptas sunt dicta omnis
+                    beatae aspernatur cupiditate ducimus repudiandae provident corrupti possimus velit et. Voluptatum
+                    commodi reiciendis numquam libero ad.</p>
+                <a href="#">View Details</a>
+            </div>
+            <div class="card3">
+                <img src="https://seahawkmedia.com/wp-content/uploads/2025/05/Modern-Project-Front-Page-Design-1024x614.jpg"
+                    alt="">
+                <h3>Wordpress Project Ideas</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, dignissimos voluptas sunt dicta omnis
+                    beatae aspernatur cupiditate ducimus repudiandae provident corrupti possimus velit et. Voluptatum
+                    commodi reiciendis numquam libero ad.</p>
+                <a href="#">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="contect">
+        <div class="contect-heading">
+            <h1>Contect Us</h1>
+            <div class="icon-text">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:ahsan@gmail.com">ahsan@gmail.com</a>
+            </div>
+            <div class="icon-text">
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:03313818523">123456789</a>
+            </div>
+            <div class="icons">
+                <a href="https://web.facebook.com/profile.php?id=100060979244882"><i
+                        class="fa-brands fa-square-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/ahsan_haider05/"><i class="fa-brands fa-square-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/ahsan-haider-895034263/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="contect-btn">
+                <a href="">View More</a>
+            </div>
+        </div>
+        <form action="">
+            <div class="contect-input">
+                <div class="input-item">
+                    <input type="name" placeholder="Ahsan">
+                </div>
+                <div class="input-item">
+                    <input type="email" placeholder="ahsan@gmail.com">
+                </div>
+                <div class="input-item">
+                    <input type="text" placeholder="Message" id="text-box">
+                </div>
+                <div class="submit-btn">
+                    <a href="">Submit</a>
+                </div>
+
+            </div>
+            <div class="btns1">
+                <a href="#contect">Sign in</a>
+            </div>
+        </form>
+    </div>
+    <footer>
+        <div class="footer">
+            <p>Copyright@Ahsan Developed with HTML CSS .Javascript</p>
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+        let type = new Typed(".auto-typed", {
+            strings: ["Ahsan", "a Coder", "a Web Developer and Web Designer"],
+            typeSpeed: 150,
+            backSpeed: 150,
+            loop: true,
+        })
+    </script>
+    <script>
+        let typed = new Typed(".Fronted", {
+            strings: ["Fronted Developer"],
+            typeSpeed: 150,
+            backSpeed: 150,
+            loop: true,
+        })
+    </script>
+
+    <script>
+        let topnav = document.getElementById('myTopnav');
+        let closeIcon = document.querySelector('.none');
+
+        function myFunction() {
+            let topnav = document.getElementById("myTopnav").style.display = 'block';
+        }
+        function crossFunction() {
+            let closeIcon = document.getElementById("myTopnav").style.display = 'none';
+        }
+    </script>
+
+</body>
+
+</html>
